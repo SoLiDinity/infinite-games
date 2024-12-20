@@ -1,11 +1,11 @@
 {
-    "name": "Infinite Games",
-    "short_name": "Infinite Games",
+    "name": "app1",
+    "short_name": "app1",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#1a1a1a",
-    "theme_color": "#1a1a1a",
-    "description": "Temukan game gratis mainkan tanpa batas!",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "A new Flutter project.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
